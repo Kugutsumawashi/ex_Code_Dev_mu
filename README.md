@@ -23,7 +23,6 @@ Cloudflare Workersで動作するAIコーディング・エージェントの開
 
 - OAuth 2.0／OpenID Connect認証・認可基盤の実装（別リポジトリ）
 - WebAuthn登録・認証、ID Token発行、UserInfo、認可サーバーの内部実装
-- WebRTC／SFU／MoQT
 - 秘密情報、Cloudflareアカウント固有値、個人メールアドレス、実運用データ
 
 OAuth／OIDC基盤との接続は、issuer、audience、scope、JWKS等の公開契約と、トークン検証アダプタの境界だけをこのリポジトリに置きます。
