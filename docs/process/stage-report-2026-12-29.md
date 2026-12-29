@@ -10,7 +10,7 @@ Workers + Durable Objects + Static AssetsのチャットUI、セッション履�
 - 観測可能振る舞い: health、session作成/再利用、履歴取得、delta/message/doneイベント、policy判定。
 
 ## 3. DFD作成・整合性確認
-`docs/architecture/dfd.json`を構造化ソース、`docs/architecture/dfd.md`を生成ビュー相当として記録した。外部送信は実プロバイダ設定時のみ。APIキーはAuthorizationヘッダ内だけに置き、履歴・ブラウザへ返さない。OAuth/OIDCとWebRTCは境界外。
+`docs/architecture/dfd.json`を構造化ソース、`docs/architecture/dfd.md`を生成ビュー相当として記録した。外部送信は実プロバイダ設定時のみ。APIキーはAuthorizationヘッダ内だけに置き、履歴・ブラウザへ返さない。OAuth/OIDCは境界外。
 
 ## 4. リファクタリング
 予算ちょうど到達時も次アクションを止めるよう、ポリシー判定を`>`から`>=`へ修正した。有限空間を網羅するテストを追加した。
