@@ -1,0 +1,1 @@
+{"name": "@ex/agent-worker", "version": "0.1.0", "private": true, "type": "module", "scripts": {"dev": "wrangler dev"}, "dependencies": {"@ex/contracts": "file:../../packages/contracts", "@ex/policy": "file:../../packages/policy"}}

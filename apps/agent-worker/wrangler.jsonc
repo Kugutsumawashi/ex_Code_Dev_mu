@@ -1,0 +1,13 @@
+{
+  // Public deployment requires authentication. Set DEV_TOKEN as a secret before deploying.
+  "name": "ex-code-dev-mu-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-12-01",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "durable_objects": { "bindings": [
+    { "name": "SESSIONS", "class_name": "SessionObject" },
+    { "name": "REGISTRY", "class_name": "RegistryObject" }
+  ]},
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SessionObject", "RegistryObject"] }],
+  "vars": { "MODEL_PROVIDER": "mock", "MAX_SESSIONS": "1" }
+}

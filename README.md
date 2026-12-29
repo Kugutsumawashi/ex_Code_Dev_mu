@@ -42,7 +42,16 @@ OAuth／OIDC基盤との接続は、issuer、audience、scope、JWKS等の公開
 
 ## 状態
 
-初期構成の段階です。パッケージマネージャ、TypeScriptツールチェーン、Agents SDKの利用範囲は未決定です。
+最小縦切りを実装済みです。npm workspaces、TypeScript、Wrangler、Vitest、素のDurable Objectを採用し、Agents SDK、D1/KV/R2、実デプロイは未実施です。既定はAPIキー不要のモックプロバイダです。
+
+## ローカル起動
+
+```sh
+npm install
+npm run dev
+```
+
+実プロバイダを使う場合は `MODEL_PROVIDER=openai-compatible`、`MODEL_BASE_URL`、`MODEL_NAME` を設定し、`MODEL_API_KEY` はWorker secretとして登録してください。公開デプロイ前に `DEV_TOKEN` secret等の認証設定が必須です。
 
 ## ライセンス
 
